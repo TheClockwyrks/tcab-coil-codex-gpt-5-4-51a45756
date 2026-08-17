@@ -1,0 +1,55 @@
+[
+  {
+    "op": "add_voice",
+    "name": "ping",
+    "wave": "square",
+    "freq": 920.0,
+    "gain": -7.0,
+    "pan": 0.0,
+    "start_ms": 0.0,
+    "dur_ms": 110.0
+  },
+  {
+    "op": "set_envelope",
+    "voice": "ping",
+    "attack_ms": null,
+    "decay_ms": null,
+    "sustain": null,
+    "release_ms": null,
+    "env": "punch"
+  },
+  {
+    "op": "set_pitch",
+    "voice": "ping",
+    "slide_to_hz": 1320.0,
+    "over_ms": 90.0
+  },
+  {
+    "op": "add_voice",
+    "name": "sparkle",
+    "wave": "triangle",
+    "freq": 1520.0,
+    "gain": -14.0,
+    "pan": 0.0,
+    "start_ms": 18.0,
+    "dur_ms": 90.0
+  },
+  {
+    "op": "set_envelope",
+    "voice": "sparkle",
+    "attack_ms": null,
+    "decay_ms": null,
+    "sustain": null,
+    "release_ms": null,
+    "env": "pluck"
+  },
+  {
+    "op": "add_delay",
+    "target": {
+      "bus": "master"
+    },
+    "time_ms": 85.0,
+    "feedback": 0.18,
+    "mix": 0.3
+  }
+]
